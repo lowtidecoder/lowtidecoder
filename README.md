@@ -17,6 +17,16 @@ I build open-source **Discord bots** and **self-hosted AI tools** designed to be
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
+### 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=lowtidecoder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="LowTideCoder GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lowtidecoder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=lowtidecoder&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="165" />
+</p>
+
 ### 📫 Connect
 * **Discord:** [Join the Veyra community](https://discord.gg/d9pKS3YaQ)
 * **Email:** lowtidecoder@proton.me
