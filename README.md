@@ -6,7 +6,7 @@ I build open-source **Discord bots** and **self-hosted AI tools** designed to be
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Self-hostable AI chat assistant with browser-based inference, saved chats, prompts, and profiles. No account or API key required for local use. ([Live site](https://lowtidecoder.github.io/Veyra-AI/)) | TypeScript |
+| **[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Self-hosted AI chat with on-device inference, optional cloud integrations, and a built-in code & trading assistant. ([Live site](https://lowtidecoder.github.io/Veyra-AI/)) | TypeScript |
 | **[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Single-server AI Discord bot with private ephemeral `/echo` replies and coding mode powered by Groq. ([Live site](https://lowtidecoder.github.io/Veyra-Echo/)) | JavaScript |
 | **[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Discord music bot with crystal-clear playback, shareable playlists, and queues that stay out of your way. | JavaScript |
 
