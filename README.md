@@ -12,9 +12,9 @@ I build **Discord bots** and **self-hosted AI tools**. I like giving people a ch
 
 | Project | Try it | Built with |
 | :--- | :--- | :--- |
-| **[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
-| **[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Project site ↗](https://lowtidecoder.github.io/Veyra-AI/) | TypeScript · Docker |
-| **[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
+| <img src="brands/cerberus-music.png" width="56" alt=""><br>**[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
+| <img src="brands/veyra-ai.png" width="56" alt=""><br>**[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Project site ↗](https://lowtidecoder.github.io/Veyra-AI/) | TypeScript · Docker |
+| <img src="brands/veyra-echo.png" width="56" alt=""><br>**[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
 
 ## Where to start
 
