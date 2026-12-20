@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310">
+<title>LowTideCoder — New York</title>
+<defs>
+<linearGradient id="sky"><stop stop-color="#071932"/><stop offset="1" stop-color="#195274"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdb99"/><stop offset="1" stop-color="#fa8178"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="310" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="310" fill="url(#sky)"/>
+<circle cx="949" cy="167" r="117" fill="#ffa187" opacity=".09"/>
+<circle cx="949" cy="167" r="94" fill="url(#sun)"/>
+<path d="M0 238Q210 182 454 235T838 194T1200 156V310H0" fill="#287e91"/>
+<path d="M0 248Q215 206 470 246T861 220T1200 190V310H0" fill="#11506c"/>
+<path d="M0 272Q180 213 470 266T860 247T1200 215V310H0" fill="#0a304d" stroke="#52d8cc" stroke-width="3"/>
+<path d="M0 286Q170 249 425 284T884 266T1200 249V312H0" fill="#071932"/>
+<path d="M741 103q12 -4 21 7q4 -13 20 -13M792 74q8 -3 16 5q5 -9 14 -10M1018 117q11 -7 20 3q3 -11 16 -12" fill="none" stroke="#09213a" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Verdana,DejaVu Sans,sans-serif">
+<text x="65" y="71" font-size="19" letter-spacing="5" fill="#77eee0">NEW YORK  /  OPEN SOURCE</text>
+<text x="60" y="153" font-weight="bold" font-size="79" letter-spacing="-4" fill="#f1f7ff">LowTide<tspan fill="#76ebd7">Coder</tspan></text>
+</g></g></svg>

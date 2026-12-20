@@ -1,23 +1,29 @@
-# Hi, I'm LowTideCoder 👋
+![LowTideCoder · New York · Open source](./tide.svg)
 
-I build open-source **Discord bots** and **self-hosted AI tools** designed to be fast, private, and easy to run.
+I build **Discord bots** and **self-hosted AI tools**. I like giving people a choice about where their software runs and making it clear where their data goes.
 
-### 🚀 Featured Projects
+<p align="center">
+  <a href="https://discord.gg/d9pKS3YaQ">Join the Veyra community</a> &nbsp; · &nbsp;
+  <a href="mailto:lowtidecoder@proton.me">Email me</a> &nbsp; · &nbsp;
+  <a href="https://github.com/lowtidecoder?tab=repositories">All repositories</a>
+</p>
 
-| Project | Description | Tech |
+## What I'm building
+
+| Project | Try it | Built with |
 | :--- | :--- | :--- |
-| **[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Self-hosted AI chat with on-device inference, optional cloud integrations, and a built-in code & trading assistant. ([Live site](https://lowtidecoder.github.io/Veyra-AI/)) | TypeScript |
-| **[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Single-server AI Discord bot with private ephemeral `/echo` replies and coding mode powered by Groq. ([Live site](https://lowtidecoder.github.io/Veyra-Echo/)) | JavaScript |
-| **[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Discord music bot with crystal-clear playback, shareable playlists, and queues that stay out of your way. | JavaScript |
+| **[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
+| **[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Project site ↗](https://lowtidecoder.github.io/Veyra-AI/) | TypeScript · Docker |
+| **[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
 
-### 🛠️ Tech & Tools
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+## Where to start
 
-### 📊 GitHub Stats
+- **Running a Discord server?** [Invite Cerberus](https://discord.com/oauth2/authorize?client_id=1580603865265344624&permissions=3263488&scope=bot+applications.commands) or [host your own Echo bot](https://github.com/lowtidecoder/Veyra-Echo#setup).
+- **Curious about local AI?** Explore [Veyra’s architecture](https://github.com/lowtidecoder/Veyra-AI/blob/main/ARCHITECTURE.md) and [run it locally](https://github.com/lowtidecoder/Veyra-AI#run-with-docker).
+
+<details>
+<summary>GitHub activity</summary>
+
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=lowtidecoder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="LowTideCoder GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lowtidecoder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
@@ -27,7 +33,4 @@ I build open-source **Discord bots** and **self-hosted AI tools** designed to be
   <img src="https://streak-stats.demolab.com?user=lowtidecoder&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="165" />
 </p>
 
-### 📫 Connect
-* **Discord:** [Join the Veyra community](https://discord.gg/d9pKS3YaQ)
-* **Email:** lowtidecoder@proton.me
-* **Location:** New York, USA
+</details>
