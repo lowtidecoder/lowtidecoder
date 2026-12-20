@@ -3,7 +3,7 @@
 I build **Discord bots** and **self-hosted AI tools**. I like giving people a choice about where their software runs and making it clear where their data goes.
 
 <p align="center">
-  <a href="https://discord.gg/d9pKS3YaQ">Join the Veyra community</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/d9pKS3YaQ">AI Discord</a> &nbsp; · &nbsp; <a href="https://discord.gg/pt2Z6Qaa8">Echo Discord</a> &nbsp; · &nbsp;
   <a href="mailto:lowtidecoder@proton.me">Email me</a> &nbsp; · &nbsp;
   <a href="https://github.com/lowtidecoder?tab=repositories">All repositories</a>
 </p>
