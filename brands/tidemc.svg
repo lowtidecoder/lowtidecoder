@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges">
+<title>TideMC · Beacon Bay</title>
+<path fill="#092039" d="M0 0h64v64H0z"/>
+<path fill="#114365" d="M0 25h64v39H0z"/>
+<path fill="#197599" d="M0 37h64v27H0z"/>
+<path fill="#ffcf72" d="M6 11h5v2h2v2h-2v2H9v-2H7v-2H6zM46 9h2v2h-2zM52 32h3v2h-3z"/>
+<path fill="#f6c56b" opacity=".62" d="M27 20L1 16v11l26-4zm10 0l26-4v11l-26-4z"/>
+<path fill="#071c33" d="M30 5h4v6h3v3h4v4h-2v7h4v5h-4v8h2v8h5v5h5v5H13v-5h5v-5h5v-8h2v-8h-4v-5h4v-7h-2v-4h4v-3h3z"/>
+<path fill="#ff7259" d="M31 6h6v3h-6zM30 12h4v2h4v2H26v-2h4zM27 36h10v4h2v3H25v-3h2z"/>
+<path fill="#fff4c8" d="M27 30h10v6H27zM25 43h14v5H25zM27 18h10v7H27z"/>
+<path fill="#ffbc4e" d="M27 18h2v7h-2zm8 0h2v7h-2zM23 26h18v2H23z"/>
+<path fill="#10314e" d="M31 44h3v4h-3zM31 31h2v3h-2z"/>
+<path fill="#44edcf" d="M0 46h11v3H0zm50-4h11v3H50zM4 53h9v3H4zm11 3h14v3H15zm22-3h16v3H37zm18 3h9v3h-9z"/>
+<path fill="#092039" d="M0 59h15v3h14v-3h17v3h9v-3h9v5H0z"/>
+</svg>

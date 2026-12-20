@@ -1,6 +1,6 @@
 ![LowTideCoder · New York · Open source](./tide.svg)
 
-I build **Discord bots** and **self-hosted AI tools**. I like giving people a choice about where their software runs and making it clear where their data goes.
+I build **Discord bots**, **self-hosted AI tools** and **Minecraft servers**. I like giving people a choice about where their software runs and making it clear where their data goes.
 
 <p align="center">
   <a href="https://discord.gg/SpGRKHrmAe">AI Discord</a> &nbsp; · &nbsp; <a href="https://discord.gg/bttVsumf8E">Echo Discord</a> &nbsp; · &nbsp;
@@ -15,6 +15,7 @@ I build **Discord bots** and **self-hosted AI tools**. I like giving people a ch
 | <img src="brands/cerberus-music.png" width="56" alt=""><br>**[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
 | <img src="brands/veyra-ai.png" width="56" alt=""><br>**[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Project site ↗](https://lowtidecoder.github.io/Veyra-AI/) | TypeScript · Docker |
 | <img src="brands/veyra-echo.png" width="56" alt=""><br>**[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
+| <img src="brands/tidemc.svg" width="56" alt=""><br>**[TideMC](minecraft/README.md)** | In Beacon Bay’s planned First Light playtest, the crew catches 30 fish together to light the lighthouse. [Roadmap ↗](https://trello.com/c/u4fDT84f) | Minecraft Java · Data packs |
 
 ## Where to start
 
