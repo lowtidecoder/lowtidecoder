@@ -1,26 +1,33 @@
 ![LowTideCoder · New York · Open source](./tide.svg)
 
-I build **Discord bots**, **self-hosted AI tools** and **Minecraft servers**. I like giving people a choice about where their software runs and making it clear where their data goes.
+I’m **LowTideCoder**, a developer based in New York. I build web apps and Discord bots, from the interface people use to the APIs and hosting behind it.
 
-<p align="center">
-  <a href="https://discord.gg/SpGRKHrmAe">AI Discord</a> &nbsp; · &nbsp; <a href="https://discord.gg/bttVsumf8E">Echo Discord</a> &nbsp; · &nbsp;
-  <a href="mailto:lowtidecoder@proton.me">Email me</a> &nbsp; · &nbsp;
-  <a href="https://github.com/lowtidecoder?tab=repositories">All repositories</a>
-</p>
+**[View my portfolio →](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio)** · [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)
 
-## What I'm building
+## Selected work
 
-| Project | Try it | Built with |
-| :--- | :--- | :--- |
-| <img src="brands/cerberus-music.png" width="56" alt=""><br>**[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
-| <img src="brands/veyra-ai.png" width="56" alt=""><br>**[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Website ↗](https://veyra-ai.wisp.uno/) · [API docs ↗](https://veyra-ai.wisp.uno/api/) | TypeScript · Docker |
-| <img src="brands/veyra-echo.png" width="56" alt=""><br>**[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
-| <img src="brands/tidemc.svg" width="56" alt=""><br>**[TideMC](minecraft/README.md)** | In Beacon Bay’s planned First Light playtest, the crew catches 30 fish together to light the lighthouse. [Roadmap ↗](https://trello.com/c/u4fDT84f) | Minecraft Java · Data packs |
+[![Veyra AI](./portfolio/veyra.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-ai)
+
+Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai.wisp.uno/#demo) · [Code](https://github.com/lowtidecoder/Veyra-AI)
+
+[![Cerberus Music](./portfolio/cerberus.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#cerberus-music)
+
+Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://cerberusmusic.hostedbyfps.com/) · [Code](https://github.com/lowtidecoder/Cerberus-Music)
+
+[![Veyra Echo](./portfolio/echo.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-echo)
+
+Summarize notes or get coding help in Discord with replies only you can see. [Explore Echo](https://lowtidecoder.github.io/Veyra-Echo/) · [Code](https://github.com/lowtidecoder/Veyra-Echo)
+
+## After hours
+
+I also build Minecraft servers. For [TideMC](minecraft/README.md), I’m planning a Beacon Bay playtest where players catch 30 fish together to light a lighthouse. [Follow the roadmap](https://trello.com/c/u4fDT84f).
 
 ## Where to start
 
 - **Running a Discord server?** [Invite Cerberus](https://discord.com/oauth2/authorize?client_id=1580603865265344624&permissions=3263488&scope=bot+applications.commands) or [host your own Echo bot](https://github.com/lowtidecoder/Veyra-Echo#setup).
 - **Curious about local AI?** Explore [Veyra’s architecture](https://github.com/lowtidecoder/Veyra-AI/blob/main/ARCHITECTURE.md) and [run it locally](https://github.com/lowtidecoder/Veyra-AI#run-with-docker).
+
+[AI Discord](https://discord.gg/SpGRKHrmAe) · [Echo Discord](https://discord.gg/bttVsumf8E)
 
 <details>
 <summary>GitHub activity</summary>
