@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<title>Veyra AI — SELF-HOSTED AI</title>
+<defs><linearGradient id="bg"><stop stop-color="#071529"/><stop offset="1" stop-color="#114653"/></linearGradient></defs>
+<rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+<text x="60" y="107" font-family="monospace" font-size="26" fill="#83f9de" letter-spacing="4">01  /  SELF-HOSTED AI</text>
+<text x="54" y="213" font-family="Arial, sans-serif" font-weight="bold" font-size="82" letter-spacing="-3" fill="#f6faff">Veyra AI</text>
+<g transform="translate(940 160)" fill="none" stroke="#83f9de" stroke-width="2" opacity=".94">
+<ellipse rx="145" ry="56" transform="translate(0) rotate(0)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(7.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(15)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(22.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(30)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(37.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(45)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(52.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(60)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(67.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(75)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(82.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(90)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(97.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(105)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(112.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(120)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(127.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(135)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(142.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(150)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(157.5)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(165)"/>
+<ellipse rx="145" ry="56" transform="translate(0) rotate(172.5)"/>
+</g></svg>
