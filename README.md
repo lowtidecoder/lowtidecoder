@@ -13,7 +13,7 @@ I build **Discord bots**, **self-hosted AI tools** and **Minecraft servers**. I 
 | Project | Try it | Built with |
 | :--- | :--- | :--- |
 | <img src="brands/cerberus-music.png" width="56" alt=""><br>**[Cerberus Music](https://github.com/lowtidecoder/Cerberus-Music)** | Pick a song with `/search`, reorder the queue with friends and save the set as a playlist. [Website ↗](https://cerberusmusic.hostedbyfps.com/) | Discord.js · Lavalink |
-| <img src="brands/veyra-ai.png" width="56" alt=""><br>**[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Project site ↗](https://lowtidecoder.github.io/Veyra-AI/) | TypeScript · Docker |
+| <img src="brands/veyra-ai.png" width="56" alt=""><br>**[Veyra AI](https://github.com/lowtidecoder/Veyra-AI)** | Run a chat model in your browser, connect Ollama or bring a hosted provider. [Website ↗](https://veyra-ai.wisp.uno/) · [API docs ↗](https://veyra-ai.wisp.uno/api/) | TypeScript · Docker |
 | <img src="brands/veyra-echo.png" width="56" alt=""><br>**[Veyra Echo](https://github.com/lowtidecoder/Veyra-Echo)** | Ask a coding question in Discord. Echo sends your prompt to Groq and shows the answer only to you. [Project site ↗](https://lowtidecoder.github.io/Veyra-Echo/) | Node.js · Discord.js |
 | <img src="brands/tidemc.svg" width="56" alt=""><br>**[TideMC](minecraft/README.md)** | In Beacon Bay’s planned First Light playtest, the crew catches 30 fish together to light the lighthouse. [Roadmap ↗](https://trello.com/c/u4fDT84f) | Minecraft Java · Data packs |
 
