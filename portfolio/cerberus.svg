@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<title>Cerberus Music — DISCORD AUDIO</title>
+<defs><linearGradient id="bg"><stop stop-color="#071529"/><stop offset="1" stop-color="#652440"/></linearGradient></defs>
+<rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+<text x="60" y="107" font-family="monospace" font-size="26" fill="#ffaf85" letter-spacing="4">02  /  DISCORD AUDIO</text>
+<text x="54" y="213" font-family="Arial, sans-serif" font-weight="bold" font-size="82" letter-spacing="-3" fill="#f6faff">Cerberus Music</text>
+<g transform="translate(940 160)" fill="none" stroke="#ffaf85" stroke-width="2" opacity=".94">
+<path stroke-width="6" stroke-linecap="round" d="M-184 -9v18"/>
+<path stroke-width="6" stroke-linecap="round" d="M-176 -12v24"/>
+<path stroke-width="6" stroke-linecap="round" d="M-168 -22v44"/>
+<path stroke-width="6" stroke-linecap="round" d="M-160 -37v74"/>
+<path stroke-width="6" stroke-linecap="round" d="M-152 -49v98"/>
+<path stroke-width="6" stroke-linecap="round" d="M-144 -54v108"/>
+<path stroke-width="6" stroke-linecap="round" d="M-136 -48v96"/>
+<path stroke-width="6" stroke-linecap="round" d="M-128 -34v68"/>
+<path stroke-width="6" stroke-linecap="round" d="M-120 -17v34"/>
+<path stroke-width="6" stroke-linecap="round" d="M-112 -16v32"/>
+<path stroke-width="6" stroke-linecap="round" d="M-104 -27v54"/>
+<path stroke-width="6" stroke-linecap="round" d="M-96 -35v70"/>
+<path stroke-width="6" stroke-linecap="round" d="M-88 -43v86"/>
+<path stroke-width="6" stroke-linecap="round" d="M-80 -51v102"/>
+<path stroke-width="6" stroke-linecap="round" d="M-72 -54v108"/>
+<path stroke-width="6" stroke-linecap="round" d="M-64 -48v96"/>
+<path stroke-width="6" stroke-linecap="round" d="M-56 -31v62"/>
+<path stroke-width="6" stroke-linecap="round" d="M-48 -9v18"/>
+<path stroke-width="6" stroke-linecap="round" d="M-40 -31v62"/>
+<path stroke-width="6" stroke-linecap="round" d="M-32 -43v86"/>
+<path stroke-width="6" stroke-linecap="round" d="M-24 -43v86"/>
+<path stroke-width="6" stroke-linecap="round" d="M-16 -35v70"/>
+<path stroke-width="6" stroke-linecap="round" d="M-8 -24v48"/>
+<path stroke-width="6" stroke-linecap="round" d="M0 -14v28"/>
+<path stroke-width="6" stroke-linecap="round" d="M8 -9v18"/>
+<path stroke-width="6" stroke-linecap="round" d="M16 -10v20"/>
+<path stroke-width="6" stroke-linecap="round" d="M24 -11v22"/>
+<path stroke-width="6" stroke-linecap="round" d="M32 -16v32"/>
+<path stroke-width="6" stroke-linecap="round" d="M40 -27v54"/>
+<path stroke-width="6" stroke-linecap="round" d="M48 -42v84"/>
+<path stroke-width="6" stroke-linecap="round" d="M56 -55v110"/>
+<path stroke-width="6" stroke-linecap="round" d="M64 -62v124"/>
+<path stroke-width="6" stroke-linecap="round" d="M72 -55v110"/>
+<path stroke-width="6" stroke-linecap="round" d="M80 -35v70"/>
+<path stroke-width="6" stroke-linecap="round" d="M88 -10v20"/>
+<path stroke-width="6" stroke-linecap="round" d="M96 -35v70"/>
+<path stroke-width="6" stroke-linecap="round" d="M104 -50v100"/>
+<path stroke-width="6" stroke-linecap="round" d="M112 -53v106"/>
+<path stroke-width="6" stroke-linecap="round" d="M120 -48v96"/>
+<path stroke-width="6" stroke-linecap="round" d="M128 -40v80"/>
+<path stroke-width="6" stroke-linecap="round" d="M136 -32v64"/>
+<path stroke-width="6" stroke-linecap="round" d="M144 -24v48"/>
+<path stroke-width="6" stroke-linecap="round" d="M152 -14v28"/>
+<path stroke-width="6" stroke-linecap="round" d="M160 -16v32"/>
+<path stroke-width="6" stroke-linecap="round" d="M168 -27v54"/>
+<path stroke-width="6" stroke-linecap="round" d="M176 -34v68"/>
+<path stroke-width="6" stroke-linecap="round" d="M184 -32v64"/>
+</g></svg>
