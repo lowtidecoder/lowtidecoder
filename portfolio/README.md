@@ -49,3 +49,11 @@ For example, a member can use `/summarize` to turn pasted meeting notes into up 
 ## Work with me
 
 Have a website, AI feature, or Discord integration in mind? [Email me at lowtidecoder@proton.me](mailto:lowtidecoder@proton.me) with what you’d like people to be able to do, your timeline, and any existing links.
+
+
+## Project Tracker
+
+[![Live dashboard](https://img.shields.io/badge/Live-dashboard-6259d9?style=for-the-badge)](https://lowtidecoder.github.io/Project-Tracker/) [![Source code](https://img.shields.io/badge/GitHub-source-24292f?style=for-the-badge&logo=github)](https://github.com/lowtidecoder/Project-Tracker)
+
+A responsive development workspace for tracking projects, tasks, deadlines, releases and GitHub activity. Built with vanilla JavaScript, browser storage and the public GitHub REST API; hosted on GitHub Pages without a paid backend. Includes JSON backup and restore.
+
