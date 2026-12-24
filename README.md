@@ -18,6 +18,13 @@ Build a shared music queue in Discord and save it as a playlist. [Explore Cerber
 
 Summarize notes or get coding help in Discord with replies only you can see. [Explore Echo](https://lowtidecoder.github.io/Veyra-Echo/) · [Code](https://github.com/lowtidecoder/Veyra-Echo)
 
+
+## Project Tracker
+
+[![Live dashboard](https://img.shields.io/badge/Live-dashboard-6259d9?style=for-the-badge)](https://lowtidecoder.github.io/Project-Tracker/) [![Source code](https://img.shields.io/badge/GitHub-source-24292f?style=for-the-badge&logo=github)](https://github.com/lowtidecoder/Project-Tracker)
+
+A responsive development workspace for tracking projects, tasks, deadlines, releases and GitHub activity. Built with vanilla JavaScript, browser storage and the public GitHub REST API; hosted on GitHub Pages without a paid backend. Includes JSON backup and restore.
+
 ## After hours
 
 I also build Minecraft servers. For [TideMC](minecraft/README.md), I’m planning a Beacon Bay playtest where players catch 30 fish together to light a lighthouse. [Follow the roadmap](https://trello.com/c/u4fDT84f).
