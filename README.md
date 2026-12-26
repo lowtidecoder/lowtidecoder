@@ -8,31 +8,31 @@ I’m **LowTideCoder**, a developer based in New York. I build web apps and Disc
 
 [![Veyra AI](./portfolio/veyra.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-ai)
 
-Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai.wisp.uno/#demo) · [Code](https://github.com/lowtidecoder/Veyra-AI)
+Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai.wisp.uno/#demo) · [Code](https://github.com/Veyra-AI-Studio/Veyra-AI)
 
 [![Cerberus Music](./portfolio/cerberus.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#cerberus-music)
 
-Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://cerberusmusic.hostedbyfps.com/) · [Code](https://github.com/lowtidecoder/Cerberus-Music)
+Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://github.com/Cerberus-Bots/Cerberus-Music#readme) · [Code](https://github.com/Cerberus-Bots/Cerberus-Music)
 
 [![Veyra Echo](./portfolio/echo.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-echo)
 
-Summarize notes or get coding help in Discord with replies only you can see. [Explore Echo](https://lowtidecoder.github.io/Veyra-Echo/) · [Code](https://github.com/lowtidecoder/Veyra-Echo)
+Summarize notes or get coding help in Discord with replies only you can see. [Explore Echo](https://veyra-ai-studio.github.io/Veyra-Echo/) · [Code](https://github.com/Veyra-AI-Studio/Veyra-Echo)
 
 
 ## Project Tracker
 
 [![Live dashboard](https://img.shields.io/badge/Live-dashboard-6259d9?style=for-the-badge)](https://lowtidecoder.github.io/Project-Tracker/) [![Source code](https://img.shields.io/badge/GitHub-source-24292f?style=for-the-badge&logo=github)](https://github.com/lowtidecoder/Project-Tracker)
 
-A responsive development workspace for tracking projects, tasks, deadlines, releases and GitHub activity. Built with vanilla JavaScript, browser storage and the public GitHub REST API; hosted on GitHub Pages without a paid backend. Includes JSON backup and restore.
+A read-only, responsive dashboard for public GitHub repositories across my account and organizations. It shows recent activity, stars, forks, languages and release history, with search and filters. Built with vanilla JavaScript and the public GitHub REST API, hosted on GitHub Pages without a paid backend. Private repositories and unpushed work are not visible.
 
 ## After hours
 
-I also build Minecraft servers. For [TideMC](minecraft/README.md), I’m planning a Beacon Bay playtest where players catch 30 fish together to light a lighthouse. [Follow the roadmap](https://trello.com/c/u4fDT84f).
+I also build Minecraft servers. For [TideMC](minecraft/README.md) ([community site](https://lowtide-studios.github.io/LowTideMC-Community/)), I’m planning a Beacon Bay playtest where players catch 30 fish together to light a lighthouse. [Follow the roadmap](https://trello.com/c/u4fDT84f).
 
 ## Where to start
 
-- **Running a Discord server?** [Invite Cerberus](https://discord.com/oauth2/authorize?client_id=1580603865265344624&permissions=3263488&scope=bot+applications.commands) or [host your own Echo bot](https://github.com/lowtidecoder/Veyra-Echo#setup).
-- **Curious about local AI?** Explore [Veyra’s architecture](https://github.com/lowtidecoder/Veyra-AI/blob/main/ARCHITECTURE.md) and [run it locally](https://github.com/lowtidecoder/Veyra-AI#run-with-docker).
+- **Running a Discord server?** [Invite Cerberus](https://discord.com/oauth2/authorize?client_id=1580603865265344624&permissions=3263488&scope=bot+applications.commands) or [host your own Echo bot](https://github.com/Veyra-AI-Studio/Veyra-Echo#setup).
+- **Curious about local AI?** Explore [Veyra’s architecture](https://github.com/Veyra-AI-Studio/Veyra-AI/blob/main/ARCHITECTURE.md) and [run it locally](https://github.com/Veyra-AI-Studio/Veyra-AI#run-with-docker).
 
 [AI Discord](https://discord.gg/SpGRKHrmAe) · [Echo Discord](https://discord.gg/bttVsumf8E)
 
