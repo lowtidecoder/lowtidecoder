@@ -6,7 +6,7 @@ I’m **LowTideCoder**, a developer based in New York. I build web apps and Disc
 
 [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)
 
-[![Veyra AI — Self-hosted AI](./veyra.svg)](https://github.com/lowtidecoder/Veyra-AI)
+[![Veyra AI — Self-hosted AI](./veyra.svg)](https://github.com/Veyra-AI-Studio/Veyra-AI)
 
 ### Veyra AI
 
@@ -16,11 +16,11 @@ Finding one useful answer in a long chat can take longer than asking the questio
 
 Search runs in the browser without sending a new request to a model. For the chat itself, users can run a browser model, connect Ollama, or choose a hosted provider.
 
-[Try the search example](https://veyra-ai.wisp.uno/#demo) · [Explore the API](https://veyra-ai.wisp.uno/api/) · [Source code](https://github.com/lowtidecoder/Veyra-AI)
+[Try the search example](https://veyra-ai.wisp.uno/#demo) · [Explore the API](https://veyra-ai.wisp.uno/api/) · [Source code](https://github.com/Veyra-AI-Studio/Veyra-AI)
 
 ---
 
-[![Cerberus Music — Discord audio](./cerberus.svg)](https://github.com/lowtidecoder/Cerberus-Music)
+[![Cerberus Music — Discord audio](./cerberus.svg)](https://github.com/Cerberus-Bots/Cerberus-Music)
 
 ### Cerberus Music
 
@@ -30,11 +30,11 @@ I built Cerberus for groups that take turns picking music in a voice channel. Me
 
 The queue doubles as a starting point for a playlist. Once the group has a set it likes, someone can save it with `/playlist save` and bring it back next time.
 
-[Project website](https://cerberusmusic.hostedbyfps.com/) · [Command guide](https://github.com/lowtidecoder/Cerberus-Music#commands) · [Source code](https://github.com/lowtidecoder/Cerberus-Music)
+[Project guide](https://github.com/Cerberus-Bots/Cerberus-Music#readme) · [Command guide](https://github.com/Cerberus-Bots/Cerberus-Music#commands) · [Source code](https://github.com/Cerberus-Bots/Cerberus-Music)
 
 ---
 
-[![Veyra Echo — AI in Discord](./echo.svg)](https://github.com/lowtidecoder/Veyra-Echo)
+[![Veyra Echo — AI in Discord](./echo.svg)](https://github.com/Veyra-AI-Studio/Veyra-Echo)
 
 ### Veyra Echo
 
@@ -44,7 +44,7 @@ I built Echo so a Discord member can ask for help without filling a shared chann
 
 For example, a member can use `/summarize` to turn pasted meeting notes into up to five key points, then choose what to share with the group.
 
-[Project website](https://lowtidecoder.github.io/Veyra-Echo/) · [Setup guide](https://github.com/lowtidecoder/Veyra-Echo#setup) · [Source code](https://github.com/lowtidecoder/Veyra-Echo)
+[Project website](https://veyra-ai-studio.github.io/Veyra-Echo/) · [Setup guide](https://github.com/Veyra-AI-Studio/Veyra-Echo#setup) · [Source code](https://github.com/Veyra-AI-Studio/Veyra-Echo)
 
 ## Work with me
 
@@ -55,5 +55,5 @@ Have a website, AI feature, or Discord integration in mind? [Email me at lowtide
 
 [![Live dashboard](https://img.shields.io/badge/Live-dashboard-6259d9?style=for-the-badge)](https://lowtidecoder.github.io/Project-Tracker/) [![Source code](https://img.shields.io/badge/GitHub-source-24292f?style=for-the-badge&logo=github)](https://github.com/lowtidecoder/Project-Tracker)
 
-A responsive development workspace for tracking projects, tasks, deadlines, releases and GitHub activity. Built with vanilla JavaScript, browser storage and the public GitHub REST API; hosted on GitHub Pages without a paid backend. Includes JSON backup and restore.
+A read-only, responsive dashboard for public GitHub repositories across my account and organizations. It shows recent activity, stars, forks, languages and release history, with search and filters. Built with vanilla JavaScript and the public GitHub REST API, hosted on GitHub Pages without a paid backend. Private repositories and unpushed work are not visible.
 
