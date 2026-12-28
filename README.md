@@ -8,11 +8,11 @@ I’m **LowTideCoder**, a developer based in New York. I build web apps and Disc
 
 [![Veyra AI](./portfolio/veyra.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-ai)
 
-Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai.wisp.uno/#demo) · [Code](https://github.com/Veyra-AI-Studio/Veyra-AI)
+Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai-studio.github.io/Veyra-AI/#demo) · [Code](https://github.com/Veyra-AI-Studio/Veyra-AI)
 
 [![Cerberus Music](./portfolio/cerberus.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#cerberus-music)
 
-Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://github.com/Cerberus-Bots/Cerberus-Music#readme) · [Code](https://github.com/Cerberus-Bots/Cerberus-Music)
+Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://cerberusmusic.org/) · [Command guide](https://github.com/Cerberus-Bots/Cerberus-Music#commands) · [Code](https://github.com/Cerberus-Bots/Cerberus-Music)
 
 [![Veyra Echo](./portfolio/echo.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-echo)
 
