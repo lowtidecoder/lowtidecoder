@@ -16,7 +16,7 @@ Finding one useful answer in a long chat can take longer than asking the questio
 
 Search runs in the browser without sending a new request to a model. For the chat itself, users can run a browser model, connect Ollama, or choose a hosted provider.
 
-[Try the search example](https://veyra-ai.wisp.uno/#demo) · [Explore the API](https://veyra-ai.wisp.uno/api/) · [Source code](https://github.com/Veyra-AI-Studio/Veyra-AI)
+[Try the search example](https://veyra-ai-studio.github.io/Veyra-AI/#demo) · [Explore the API](https://veyra-ai-studio.github.io/Veyra-AI/api/) · [Source code](https://github.com/Veyra-AI-Studio/Veyra-AI)
 
 ---
 
@@ -30,7 +30,7 @@ I built Cerberus for groups that take turns picking music in a voice channel. Me
 
 The queue doubles as a starting point for a playlist. Once the group has a set it likes, someone can save it with `/playlist save` and bring it back next time.
 
-[Project guide](https://github.com/Cerberus-Bots/Cerberus-Music#readme) · [Command guide](https://github.com/Cerberus-Bots/Cerberus-Music#commands) · [Source code](https://github.com/Cerberus-Bots/Cerberus-Music)
+[Project website](https://cerberusmusic.org/) · [Project guide](https://github.com/Cerberus-Bots/Cerberus-Music#readme) · [Command guide](https://github.com/Cerberus-Bots/Cerberus-Music#commands) · [Source code](https://github.com/Cerberus-Bots/Cerberus-Music)
 
 ---
 
