@@ -2,6 +2,8 @@
 
 # Selected work
 
+[Explore the interactive portfolio website →](https://lowtidecoder.github.io/lowtidecoder/portfolio/)
+
 I’m **LowTideCoder**, a developer based in New York. I build web apps and Discord bots, from the interface people use to the APIs and hosting behind it.
 
 [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)

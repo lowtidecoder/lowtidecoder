@@ -2,7 +2,7 @@
 
 I’m **LowTideCoder**, a developer based in New York. I build web apps and Discord bots, from the interface people use to the APIs and hosting behind it.
 
-**[View my portfolio →](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio)** · [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)
+**[View my portfolio website →](https://lowtidecoder.github.io/lowtidecoder/portfolio/)** · [Case studies](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio) · [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)
 
 ## Selected work
 
