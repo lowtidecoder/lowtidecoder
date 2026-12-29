@@ -24,3 +24,7 @@ Open http://localhost:8080/portfolio/. No build is required. The site requests n
 Project and contribution information is in `portfolio/index.html` (including statuses). Confirm links and features against the upstream repositories before changing claims. New project cards need a `data-category` attribute with one or more of `discord`, `web`, and `ai`. Status labels are descriptive, not automated uptime checks. The command examples run on this page with canned responses and don't connect to Discord or load music. Pricing in the inquiry form represents the client's proposed budget only, not published service prices.
 
 The systems lab switches between illustrative Discord, web and AI workflows using local data only. It does not connect to a running server or model; the visual animations respect reduced-motion preferences.
+
+## Cache-safe static assets
+
+The HTML references content-fingerprinted CSS and JavaScript filenames (the first 12 hexadecimal characters of SHA-256) so browsers cannot mix a new page with an older cached stylesheet or script. Whenever either asset changes, copy the new bytes to a fresh fingerprinted filename, update the corresponding HTML reference, and deploy the files together. Keep previously published filenames available for cached documents.
