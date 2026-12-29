@@ -8,6 +8,33 @@ function closeMenu() { nav.classList.remove('is-open'); menuToggle.setAttribute(
 menuToggle.addEventListener('click', () => { const opened = nav.classList.toggle('is-open'); menuToggle.setAttribute('aria-expanded', String(opened)); });
 nav.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
 document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); menuToggle.focus(); } });
+// Every architecture panel is an illustrative, local-only workflow.
+const architectureTabs = byId('architecture-tabs');
+architectureTabs.hidden = false;
+const architectures = {
+  discord: { file: 'workflow.discord', nodes: [['Discord gateway','Slash command'],['Bot runtime','Permissions & state'],['Data / services','Queues & workflows']], core:['BOT','WORKFLOW'], lines: [['event','validate permissions'],['handler','resolve command'],['response','update member interface']] },
+  web: { file: 'workflow.web', nodes: [['Web interface','User interaction'],['Application API','Validate & route'],['Data layer','Read or update state']], core:['WEB','WORKFLOW'], lines: [['request','validate user input'],['api','apply application logic'],['interface','render result']] },
+  ai: { file: 'workflow.ai', nodes: [['Prompt UI','User request'],['AI adapter','Provider selection'],['Model & context','Hosted or local options']], core:['AI','WORKFLOW'], lines: [['prompt','apply context and limits'],['provider','route approved request'],['response','display result']] }
+};
+function selectArchitecture(key) {
+  const data = architectures[key];
+  if (!data) return;
+  architectureTabs.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.architecture === key)));
+  data.nodes.forEach((node,i) => {
+    byId('architecture-node-' + (i+1)).textContent = node[0];
+    byId('architecture-sub-' + (i+1)).textContent = node[1];
+  });
+  const title = byId('architecture-core-title');
+  title.replaceChildren(document.createTextNode(data.core[0]), document.createElement('br'), document.createTextNode(data.core[1]));
+  byId('architecture-file').textContent = data.file;
+  const output = byId('architecture-output');
+  output.replaceChildren(...data.lines.map(([token,detail],i) => {
+    const line = document.createElement('div'), number = document.createElement('span'), words = document.createElement('span'), label = document.createElement('span');
+    number.className = 'code-num'; number.textContent = '0'+(i+1); label.className = 'code-token'; label.textContent = token;
+    words.append(label, document.createTextNode(' → '+detail)); line.append(number,words); return line;
+  }));
+}
+architectureTabs.querySelectorAll('button').forEach(button => button.addEventListener('click', () => selectArchitecture(button.dataset.architecture)));
 const filters = byId('project-filters');
 const cards = Array.from(document.querySelectorAll('.project-card'));
 const chips = Array.from(filters.querySelectorAll('button'));
@@ -58,6 +85,10 @@ const draft = byId('draft');
 const formStatus = byId('form-status');
 const openEmail = byId('open-email');
 const description = byId('description');
+const descriptionCount = byId('description-count');
+function updateDescriptionCount() { descriptionCount.textContent = description.value.length + ' / 700 characters'; }
+description.addEventListener('input', updateDescriptionCount);
+updateDescriptionCount();
 const nameInput = byId('name');
 const projectURL = byId('project-url');
 function clearDraft() {

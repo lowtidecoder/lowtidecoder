@@ -1,6 +1,6 @@
 # LowTideCoder portfolio website
 
-This is a self-contained, dependency-free static HTML/CSS/JavaScript portfolio alongside the pre-existing Markdown case-study page and artwork. Its features are a responsive navigation menu, category-filtered project gallery, local-only Discord-style command simulation, validated inquiry builder that prepares an email draft, and links to source repositories and public project pages.
+This is a self-contained, dependency-free static HTML/CSS/JavaScript portfolio alongside the pre-existing Markdown case-study page and artwork. Its features are a responsive navigation menu, category-filtered project gallery, interactive local architecture examples, local-only Discord-style command simulation, validated inquiry builder that prepares an email draft, and links to source repositories and public project pages.
 
 ## Preview locally
 
@@ -22,3 +22,5 @@ Open http://localhost:8080/portfolio/. No build is required. The site requests n
 ## Maintaining the content
 
 Project and contribution information is in `portfolio/index.html` (including statuses). Confirm links and features against the upstream repositories before changing claims. New project cards need a `data-category` attribute with one or more of `discord`, `web`, and `ai`. Status labels are descriptive, not automated uptime checks. The command examples run on this page with canned responses and don't connect to Discord or load music. Pricing in the inquiry form represents the client's proposed budget only, not published service prices.
+
+The systems lab switches between illustrative Discord, web and AI workflows using local data only. It does not connect to a running server or model; the visual animations respect reduced-motion preferences.
