@@ -1,51 +1,39 @@
 ![LowTideCoder · New York · Open source](./tide.svg)
 
-I’m **LowTideCoder**, a developer based in New York. I build web apps and Discord bots, from the interface people use to the APIs and hosting behind it.
+## Full-stack developer based in New York
 
-**[View my portfolio website →](https://lowtidecoder.github.io/lowtidecoder/portfolio/)** · [Case studies](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio) · [Discuss a project](mailto:lowtidecoder@proton.me) · [Browse my code](https://github.com/lowtidecoder?tab=repositories)
+I’m **LowTideCoder**. I build self-hosted AI tools, Discord bots, and web dashboards. I work across the stack, from browser interfaces to Node.js APIs and Docker deployments.
 
-## Selected work
+**[Portfolio](https://lowtidecoder.github.io/lowtidecoder/portfolio/)** · [Case studies](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio) · [Email me](mailto:lowtidecoder@proton.me)
 
-[![Veyra AI](./portfolio/veyra.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-ai)
+## Selected projects
 
-Search past conversations in your browser or run your own AI assistant with Docker. [Try Veyra](https://veyra-ai-studio.github.io/Veyra-AI/#demo) · [Code](https://github.com/Veyra-AI-Studio/Veyra-AI)
+### [Veyra AI](https://github.com/Veyra-AI-Studio/Veyra-AI) · Self-hosted AI assistant
 
-[![Cerberus Music](./portfolio/cerberus.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#cerberus-music)
+Veyra lets you switch between local and hosted models. I built conversation search to run in the browser, so you can find a past answer without making another model request.
 
-Build a shared music queue in Discord and save it as a playlist. [Explore Cerberus](https://cerberusmusic.org/) · [Command guide](https://github.com/Cerberus-Bots/Cerberus-Music#commands) · [Code](https://github.com/Cerberus-Bots/Cerberus-Music)
+**TypeScript · Docker · Ollama** &nbsp; [Try the search demo](https://veyra-ai-studio.github.io/Veyra-AI/#demo)
 
-[![Veyra Echo](./portfolio/echo.svg)](https://github.com/lowtidecoder/lowtidecoder/tree/main/portfolio#veyra-echo)
+### [Cerberus Music](https://github.com/Cerberus-Bots/Cerberus-Music) · Discord music bot
 
-Summarize notes or get coding help in Discord with replies only you can see. [Explore Echo](https://veyra-ai-studio.github.io/Veyra-Echo/) · [Code](https://github.com/Veyra-AI-Studio/Veyra-Echo)
+Members of a voice channel can take turns adding tracks, rearrange the queue together, and save the lineup with `/playlist save` for the next session.
 
+**Node.js · discord.js · Lavalink** &nbsp; [Browse commands](https://github.com/Cerberus-Bots/Cerberus-Music#commands)
 
-## Project Tracker
+### [Project Tracker](https://github.com/lowtidecoder/Project-Tracker) · GitHub dashboard
 
-[![Live dashboard](https://img.shields.io/badge/Live-dashboard-6259d9?style=for-the-badge)](https://lowtidecoder.github.io/Project-Tracker/) [![Source code](https://img.shields.io/badge/GitHub-source-24292f?style=for-the-badge&logo=github)](https://github.com/lowtidecoder/Project-Tracker)
+I built this dashboard to follow releases and recent changes across my personal repositories and organizations. It reads public data directly from GitHub and runs on GitHub Pages.
 
-A read-only, responsive dashboard for public GitHub repositories across my account and organizations. It shows recent activity, stars, forks, languages and release history, with search and filters. Built with vanilla JavaScript and the public GitHub REST API, hosted on GitHub Pages without a paid backend. Private repositories and unpushed work are not visible.
+**JavaScript · GitHub REST API** &nbsp; [Open the dashboard](https://lowtidecoder.github.io/Project-Tracker/)
 
-## After hours
+### [Veyra Echo](https://github.com/Veyra-AI-Studio/Veyra-Echo) · AI assistant for Discord
 
-I also build Minecraft servers. For [TideMC](minecraft/README.md) ([community site](https://lowtide-studios.github.io/LowTideMC-Community/)), I’m planning a Beacon Bay playtest where players catch 30 fish together to light a lighthouse. [Follow the roadmap](https://trello.com/c/u4fDT84f).
+Echo sends a question to Groq and shows the answer only to the person who asked. Members can summarize notes or get help with code without interrupting a channel conversation.
 
-## Where to start
+**Node.js · discord.js · Groq** &nbsp; [Explore Echo](https://veyra-ai-studio.github.io/Veyra-Echo/)
 
-- **Running a Discord server?** [Invite Cerberus](https://discord.com/oauth2/authorize?client_id=1580603865265344624&permissions=3263488&scope=bot+applications.commands) or [host your own Echo bot](https://github.com/Veyra-AI-Studio/Veyra-Echo#setup).
-- **Curious about local AI?** Explore [Veyra’s architecture](https://github.com/Veyra-AI-Studio/Veyra-AI/blob/main/ARCHITECTURE.md) and [run it locally](https://github.com/Veyra-AI-Studio/Veyra-AI#run-with-docker).
+## Community projects
 
-[AI Discord](https://discord.gg/SpGRKHrmAe) · [Echo Discord](https://discord.gg/bttVsumf8E)
+I also design multiplayer challenges for [TideMC](https://github.com/lowtidecoder/lowtidecoder/tree/main/minecraft). In the planned Beacon Bay playtest, players work together to catch 30 fish and light the town’s lighthouse.
 
-<details>
-<summary>GitHub activity</summary>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=lowtidecoder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="LowTideCoder GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lowtidecoder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=lowtidecoder&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" height="165" />
-</p>
-
-</details>
+[Visit TideMC](https://lowtide-studios.github.io/LowTideMC-Community/) · [Veyra Discord](https://discord.gg/SpGRKHrmAe) · [Echo Discord](https://discord.gg/bttVsumf8E)
